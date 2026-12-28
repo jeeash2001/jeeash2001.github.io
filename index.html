@@ -71,9 +71,10 @@
         <article class="skill-card"><div class="skill-icon">☁</div><h3>Cloud & Infrastructure</h3><p>AWS · EC2 · VPC · IAM · S3 · RDS · EBS · Load Balancing · Auto Scaling</p></article>
         <article class="skill-card"><div class="skill-icon">⌘</div><h3>OS & Scripting</h3><p>Linux · User & permissions · Process management · Bash scripting</p></article>
         <article class="skill-card"><div class="skill-icon">◈</div><h3>Containers</h3><p>Docker · Dockerfile · Compose · Images · Containers · Networking · Volumes</p></article>
-        <article class="skill-card"><div class="skill-icon">✣</div><h3>Orchestration</h3><p>Kubernetes · Pods · Deployments · Services · PV/PVC · HPA · Ingress · Helm</p></article>
-        <article class="skill-card"><div class="skill-icon">⟳</div><h3>CI/CD & Automation</h3><p>Jenkins · Pipeline · GitHub · Webhooks · Docker Hub</p></article>
+        <article class="skill-card"><div class="skill-icon">✣</div><h3>Orchestration</h3><p>Kubernetes · Pods · Deployments · Services · PV/PVC · HPA · Ingress · Helm · Argo CD</p></article>
+        <article class="skill-card"><div class="skill-icon">⟳</div><h3>CI/CD & Automation</h3><p>Jenkins · Pipeline · GitHub · Webhooks · Docker Hub · Argo CD</p></article>
         <article class="skill-card"><div class="skill-icon">⌁</div><h3>Infrastructure as Code</h3><p>Terraform fundamentals · Variables · Locals · Loops · Conditions</p></article>
+        <article class="skill-card"><div class="skill-icon">▥</div><h3>Monitoring & Observability</h3><p>Prometheus · Grafana · Metrics · Dashboards · Infrastructure monitoring</p></article>
         <article class="skill-card"><div class="skill-icon">⌗</div><h3>Programming & Data</h3><p>Java · MySQL · MongoDB · Python (Flask project exposure)</p></article>
         <article class="skill-card"><div class="skill-icon">⌁</div><h3>Web & Tools</h3><p>Nginx · Git · GitHub · YAML · REST APIs</p></article>
       </div>
@@ -84,24 +85,48 @@
       <div class="section-heading"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects that turn<br><span class="gradient-text">learning into practice.</span></h2></div>
       <div class="projects-grid">
         <article class="project-card project-featured">
-          <div class="project-top"><span class="project-number">PROJECT 01</span><span class="project-type">CLOUD ARCHITECTURE</span></div>
-          <div class="project-visual architecture-visual">
-            <div class="arch-cloud">AWS CLOUD</div><div class="arch-vpc"><span>VPC</span><div class="arch-row"><div>Public Subnet<br><b>EC2 / Nginx</b></div><div>Private Subnet<br><b>Application</b></div><div>Private Subnet<br><b>Amazon RDS</b></div></div></div>
+          <div class="project-top"><span class="project-number">PROJECT 04</span><span class="project-type">KUBERNETES · CI/CD</span></div>
+          <div class="project-visual blog-visual" aria-label="Blog application deployment workflow">
+            <div class="blog-cloud">AWS CLOUD</div>
+            <div class="blog-flow">
+              <div class="blog-stage"><span class="stage-icon">⌘</span><b>Jenkins</b><small>CI/CD</small></div>
+              <span class="flow-arrow">→</span>
+              <div class="blog-stage"><span class="stage-icon">◉</span><b>Quality</b><small>SonarQube · Trivy</small></div>
+              <span class="flow-arrow">→</span>
+              <div class="blog-stage"><span class="stage-icon">▣</span><b>Amazon ECR</b><small>Container image</small></div>
+              <span class="flow-arrow">→</span>
+              <div class="blog-stage"><span class="stage-icon">☸</span><b>Amazon EKS</b><small>Kubernetes</small></div>
+            </div>
+            <div class="blog-monitor"><span>◉ Prometheus</span><span>▥ Grafana</span><span>Live monitoring</span></div>
           </div>
-          <h3>AWS Three-Tier Architecture</h3>
-          <p>Designed and deployed a three-tier application environment using AWS networking and compute services, with a Flask application and managed database.</p>
-          <div class="tag-row"><span>AWS</span><span>VPC</span><span>EC2</span><span>RDS</span><span>Nginx</span><span>Flask</span></div>
-          <div class="project-links"><a href="https://github.com/jeeash2001/Project-3-Tier-aws-architecture" target="_blank" rel="noreferrer">View GitHub repository ↗</a><span>GUVI project</span></div>
+          <h3>Production-Level Three-Tier Blog Application</h3>
+          <p>Designed and deployed a three-tier blog application on AWS using EKS, with a Jenkins CI/CD pipeline, container image management, security and code-quality checks, and application monitoring.</p>
+          <div class="tag-row"><span>AWS</span><span>EKS</span><span>Jenkins</span><span>ECR</span><span>SonarQube</span><span>Trivy</span><span>Prometheus</span><span>Grafana</span></div>
+          <div class="project-links"><a href="https://github.com/Vennilavanguvi/BlogReact" target="_blank" rel="noreferrer">View GitHub repository ↗</a><span>Project 04</span></div>
         </article>
+
         <article class="project-card">
-          <div class="project-top"><span class="project-number">PROJECT 02</span><span class="project-type">CI/CD AUTOMATION</span></div>
-          <div class="project-visual pipeline-visual">
-            <div class="pipeline-node">GitHub</div><b>→</b><div class="pipeline-node">Jenkins</div><b>→</b><div class="pipeline-node">Docker</div><b>→</b><div class="pipeline-node">EC2</div>
+          <div class="project-top"><span class="project-number">PROJECT 05</span><span class="project-type">GITOPS · CI/CD</span></div>
+          <div class="project-visual habit-visual">
+            <div class="habit-node">GitHub</div><b>→</b><div class="habit-node">Jenkins<br><small>Maven · Test</small></div><b>→</b><div class="habit-node">SonarQube</div><b>→</b><div class="habit-node">Docker</div>
+            <div class="habit-deploy">Helm → Argo CD → Kubernetes</div>
           </div>
-          <h3>Kanban Dashboard CI/CD Pipeline</h3>
-          <p>Built a Jenkins pipeline to check out application code, build and test a Docker image, publish it to a registry and deploy the container on AWS EC2.</p>
-          <div class="tag-row"><span>Jenkins</span><span>Docker</span><span>GitHub</span><span>Docker Hub</span><span>AWS EC2</span></div>
-          <div class="project-links"><a href="https://github.com/jeeash2001/kanban-dashboard" target="_blank" rel="noreferrer">View GitHub repository ↗</a><span>GUVI project</span></div>
+          <h3>Java Application CI/CD with GitOps</h3>
+          <p>Built a Java application delivery pipeline using Jenkins and Maven for build and test, SonarQube for code analysis, Docker for containerization, and Helm with Argo CD for Kubernetes deployment.</p>
+          <div class="tag-row"><span>Jenkins</span><span>Maven</span><span>SonarQube</span><span>Docker</span><span>Helm</span><span>Argo CD</span><span>Kubernetes</span></div>
+          <div class="project-links"><a href="https://github.com/Vennilavanguvi/HabitApp" target="_blank" rel="noreferrer">View GitHub repository ↗</a><span>Project 05</span></div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top"><span class="project-number">PROJECT 03</span><span class="project-type">INFRASTRUCTURE AS CODE</span></div>
+          <div class="project-visual terraform-visual">
+            <div class="tf-source">GitHub Actions</div><b>→</b><div class="tf-source">Terraform</div><b>→</b><div class="tf-source">AWS</div>
+            <div class="tf-services"><span>VPC</span><span>Subnets</span><span>EC2</span><span>S3</span><span>IAM · OIDC</span></div>
+          </div>
+          <h3>AWS Infrastructure Automation with Terraform</h3>
+          <p>Automated AWS infrastructure provisioning with Terraform and GitHub Actions, using pipeline stages for formatting, validation, planning and deployment, with GitHub OIDC-based AWS authentication.</p>
+          <div class="tag-row"><span>Terraform</span><span>AWS</span><span>GitHub Actions</span><span>OIDC</span><span>IAM</span><span>VPC</span><span>EC2</span><span>S3</span></div>
+          <div class="project-links"><a href="https://github.com/jeeash2001" target="_blank" rel="noreferrer">Explore GitHub profile ↗</a><span>Project 03</span></div>
         </article>
       </div>
       <div class="github-callout"><div><p class="eyebrow">MORE CODE & LEARNING</p><h3>Explore my GitHub.</h3><p>Visit my profile for repositories, project updates and hands-on practice.</p></div><a class="button button-primary" href="https://github.com/jeeash2001" target="_blank" rel="noreferrer">Open GitHub <span>↗</span></a></div>
